@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Please cite the accompanying anonymous AAAI-27 submission.
+message: Please cite our paper when using this code.
 title: Gradient-Density Routing for Region-Heterogeneous PDE Foundation Models
 type: software
 authors:
@@ -7,4 +7,4 @@ authors:
 version: 1.0.0
 date-released: 2026-07-29
 license: Apache-2.0
-abstract: Anonymous implementation and reproducibility artifact for the paper.
+abstract: Code and reproducibility artifact for our paper.

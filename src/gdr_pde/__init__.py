@@ -1,4 +1,4 @@
-"""Anonymous GDR implementation for region-heterogeneous PDE modeling."""
+"""GDR implementation for our paper on region-heterogeneous PDE modeling."""
 
 from .config import (
     ConfigError,

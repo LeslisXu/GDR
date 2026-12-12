@@ -1,4 +1,4 @@
-"""Release hygiene checks for the anonymous source artifact."""
+"""Release hygiene checks for the GDR source artifact."""
 
 from __future__ import annotations
 
@@ -114,7 +114,7 @@ def scan_tree(root: str | Path) -> list[Finding]:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Check an anonymous GDR source tree before submission.",
+        description="Check a GDR source tree before release.",
     )
     parser.add_argument("root", type=Path, nargs="?", default=Path("."))
     return parser

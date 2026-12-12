@@ -1,8 +1,8 @@
 # Gradient-Density Routing for Region-Heterogeneous PDE Foundation Models
 
-Anonymous AAAI-27 research artifact containing the paper's Gradient-Density
-Routing (GDR) models, dense PDE-Transformer controls, and minimal supervised
-training and evaluation code. Datasets and pretrained weights are not included.
+Code for our paper, including Gradient-Density Routing (GDR) models,
+dense PDE-Transformer controls, and minimal supervised training and evaluation
+code. Datasets and pretrained weights are not included.
 
 ## Installation
 
@@ -108,7 +108,7 @@ Run all local checks with:
 python -m pytest -q
 ```
 
-## Building the submission archive
+## Building the source archive
 
 The release scanner rejects private paths, credentials, personal email
 addresses, large files, datasets, and checkpoints. The builder normalizes file

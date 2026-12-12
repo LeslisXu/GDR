@@ -39,7 +39,7 @@ def test_submission_archive_is_deterministic_and_excludes_internal_files(
     with tarfile.open(first, "r:gz") as archive:
         names = archive.getnames()
 
-    assert "AAAI27_GDR_code/README.md" in names
+    assert "GDR_code/README.md" in names
     assert not any("/.git/" in f"/{name}/" for name in names)
     assert not any("/docs/superpowers/" in f"/{name}/" for name in names)
     assert not any(Path(name).suffix in {".pt", ".pth", ".ckpt"} for name in names)

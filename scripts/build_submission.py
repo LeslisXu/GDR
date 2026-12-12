@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deterministic anonymous source archive."""
+"""Build a deterministic source archive for our paper."""
 
 from __future__ import annotations
 
@@ -16,7 +16,7 @@ def build_archive(
     root: str | Path,
     output: str | Path,
     *,
-    archive_root: str = "AAAI27_GDR_code",
+    archive_root: str = "GDR_code",
 ) -> Path:
     """Validate and archive the public file set with normalized metadata."""
 
@@ -51,13 +51,13 @@ def build_archive(
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Build the deterministic AAAI-27 GDR source archive.",
+        description="Build the deterministic GDR source archive for our paper.",
     )
     parser.add_argument("--root", type=Path, default=Path("."))
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("dist/AAAI27_GDR_code.tar.gz"),
+        default=Path("dist/GDR_code.tar.gz"),
     )
     return parser
 
