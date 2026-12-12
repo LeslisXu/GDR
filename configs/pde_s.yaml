@@ -1,0 +1,26 @@
+model:
+  name: pde-s
+  sample_size: 256
+  num_timesteps: 2
+  patch_size: 4
+  periodic: true
+  carrier_token_active: false
+data:
+  root: .
+  train_file: train.pt
+  val_file: val.pt
+  test_file: test.pt
+  datasets: [gs_alpha, diff, burgers, kdv, ks]
+  batch_size: 48
+  num_workers: 6
+optimization:
+  epochs: 100
+  learning_rate: 4.0e-5
+  weight_decay: 0.0
+  gradient_accumulation: 8
+  aux_loss_weight: 0.0
+  precision: bf16
+  seed: 0
+evaluation:
+  rollout_steps: 1
+  prediction_start: 1

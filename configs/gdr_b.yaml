@@ -1,0 +1,34 @@
+model:
+  name: gdr-b
+  sample_size: 256
+  num_timesteps: 2
+  patch_size: 4
+  periodic: true
+  carrier_token_active: false
+  args:
+    num_shared_experts: 2
+    num_routed_experts: 4
+    top_k: 2
+    dropout: 0.0
+    routing_mode: gradient_moe
+    gradient_route_ratio: 0.5
+    gradient_score_mode: grad+lap
+data:
+  root: .
+  train_file: train.pt
+  val_file: val.pt
+  test_file: test.pt
+  datasets: [gs_alpha, diff, burgers, kdv, ks]
+  batch_size: 20
+  num_workers: 6
+optimization:
+  epochs: 120
+  learning_rate: 4.0e-5
+  weight_decay: 0.0
+  gradient_accumulation: 8
+  aux_loss_weight: 0.1
+  precision: bf16
+  seed: 0
+evaluation:
+  rollout_steps: 1
+  prediction_start: 1

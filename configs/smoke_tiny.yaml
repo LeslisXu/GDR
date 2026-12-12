@@ -1,0 +1,33 @@
+model:
+  name: pde-custom
+  sample_size: 16
+  num_timesteps: 2
+  patch_size: 4
+  periodic: true
+  carrier_token_active: false
+  args:
+    window_size: 2
+    hidden_size: 16
+    depth: [1, 1, 1]
+    num_heads: 4
+    mlp_ratio: 2
+    learn_sigma: false
+data:
+  root: .
+  train_file: train.pt
+  val_file: val.pt
+  test_file: test.pt
+  datasets: [gs_alpha, diff, burgers, kdv, ks]
+  batch_size: 1
+  num_workers: 0
+optimization:
+  epochs: 1
+  learning_rate: 1.0e-3
+  weight_decay: 0.0
+  gradient_accumulation: 1
+  aux_loss_weight: 0.0
+  precision: fp32
+  seed: 0
+evaluation:
+  rollout_steps: 1
+  prediction_start: 1

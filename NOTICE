@@ -1,0 +1,8 @@
+Gradient-Density Routing for Region-Heterogeneous PDE Foundation Models
+Copyright 2026 Anonymous Authors
+
+This product includes software adapted from PDE-Transformer, distributed under
+the Apache License, Version 2.0. The retained model implementation has been
+reorganized into a standalone research artifact and extended with
+gradient-density routed mixture-of-experts layers, strict external tensor data
+loading, and minimal training and evaluation entry points.

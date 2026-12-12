@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gdr-pde"
+version = "1.0.0"
+description = "Anonymous implementation of gradient-density routing for PDE foundation models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = [
+  "torch>=2.1",
+  "numpy>=1.24",
+  "PyYAML>=6.0",
+  "einops>=0.7",
+  "timm>=0.9",
+  "diffusers>=0.27",
+  "transformers>=4.38",
+]
+
+[project.scripts]
+gdr-train = "gdr_pde.train:main"
+gdr-evaluate = "gdr_pde.evaluate:main"
+gdr-inspect = "gdr_pde.inspect_model:main"
+gdr-hygiene = "gdr_pde.hygiene:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,6 @@
+datasets:
+  - gs_alpha
+  - diff
+  - burgers
+  - kdv
+  - ks
